@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi everyone, I'm MeekHare50 🌿
 
-<!--
-**MeekHare50/MeekHare50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student who is never far from language learning
 
-Here are some ideas to get you started:
+I'm a CS student. Writing software, learning in public. Writing from Cambridge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## These days
+
+- 📚 Learning Rust and Zig
+- 🔨 Building a weekend experiment
+- 📍 Around Cambridge
+
+## Quick intro
+
+- 🗣️ Learning Slovak & Swedish
+- ⚡ Into sci-fi novels and reading
+- 🌱 Learning Vietnamese and Dutch
+
+## Off the clock
+
+- ⚡ I still keep a TODO.txt.
+
+## Toolbox
+
+- SQL & PostgreSQL
+- Go & PostgreSQL
+- Python & pandas
+- Perl
+- Go & Docker
